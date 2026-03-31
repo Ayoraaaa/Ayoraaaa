@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ayora Fernando</h1>
+<h3 align="center"> Computer Science Undergraduate</h3>
 
-<!--
-**Ayoraaaa/Ayoraaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Ayoraaaa&label=Profile%20views&color=blue&style=plastic" />
+</p>
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+-  ⚡ Angular for frontend development  
+- ☕ Spring Boot for backend services  
+- 💻 C++ for problem solving & data structures  
+- 🔗 REST API design & optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
