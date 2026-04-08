@@ -4,8 +4,8 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ayoraaaa&label=Profile%20views&color=0eb42f&style=flat" alt="ayoraaaa" /> </p>
 
 - 🌱 I’m currently learning
-- Power BI
-- Angualr (basics) 
+     -  Power BI
+     - Angualr (basics) 
 
 - 👨‍💻 Portfolio: [ayora-portfolio.vercel.app](ayora-portfolio.vercel.app)
 
