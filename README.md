@@ -73,4 +73,4 @@
 ---
 
 ### ⚡ Fun Fact
-I enjoy building real-world systems and exploring data-driven solutions 🚀
+I enjoy building real-world systems and exploring data-driven solutions with best quality 🚀
