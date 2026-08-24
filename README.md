@@ -7,9 +7,9 @@
 ---
 
 ### 🌱 Currently Learning
-- Power BI (Data Visualization & Dashboards)
-- Angular (Basics)
-- Advanced Fullstack Development
+- PlayWrite
+- N8N workflows
+- API automation 
 
 ---
 
